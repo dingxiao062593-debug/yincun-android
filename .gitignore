@@ -1,0 +1,12 @@
+build/
+dist/
+qa/
+tools/
+*.keystore
+*.jks
+*.apk
+password.txt
+local.properties
+.idea/
+.gradle/
+__pycache__/
